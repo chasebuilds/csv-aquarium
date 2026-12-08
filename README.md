@@ -43,7 +43,7 @@ No install, no build step, no dependencies. Open the page and a tank of 436 frog
 py -3.14 -m http.server 8841 --directory docs
 ```
 
-Then open http://127.0.0.1:8841/. Tests: `node --test` (Node 20+, 58 tests, no packages to install).
+Then open http://127.0.0.1:8841/. Tests: `node --test` (Node 20+, 64 tests, no packages to install).
 
 `tools/make_frogs_csv.py tools/source/frogs-checklist.csv` rebuilds `docs/data/frogs.csv` exactly (the checklist is committed in `tools/source/`; it is the GBIF/Wikidata export used for this portfolio). `tools/shots.mjs` takes screenshots through headless Edge or Chrome.
 
