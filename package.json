@@ -1,0 +1,8 @@
+{
+  "name": "csv-aquarium",
+  "version": "1.0.0",
+  "description": "Every row of a table becomes a living fish in a beautiful aquarium.",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}

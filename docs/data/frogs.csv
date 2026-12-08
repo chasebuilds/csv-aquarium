@@ -1,0 +1,437 @@
+species,commonName,family,genus,iucnStatus,languages,genusSize,familySize,nameLength,gbifKey,wikidata
+Papurana arfaki,,Ranidae,Papurana,LC,1,16,447,15,10677151,Q28050095
+Philautus davidlabangi,David Labang’s Bush Frog,Rhacophoridae,Philautus,LC,1,56,453,22,9025994,Q3378881
+Oreophryne flava,Irian Jaya Cross Frog,Microhylidae,Oreophryne,DD,1,73,736,16,5216561,Q2702549
+Agalychnis callidryas,red-eyed tree frog,Phyllomedusidae,Agalychnis,LC,71,13,66,21,2428197,Q337616
+Incilius holdridgei,Holdridge's Toad,Bufonidae,Incilius,CR,3,39,655,19,2422371,Q28004661
+Telmatobius macrostomus,Lake Junin frog,Telmatobiidae,Telmatobius,EN,7,63,63,23,10886038,Q306825
+Amolops shihaitaoi,Hekou Torrent Frog,Ranidae,Amolops,unknown,4,64,447,18,11540518,Q116944117
+Cophixalus australis,Southern Ornate Nursery-frog,Microhylidae,Cophixalus,LC,1,68,736,20,8708974,Q2996750
+Rana arvalis,Moor Frog,Ranidae,Rana,LC,44,68,447,12,2426789,Q44324
+Leptobrachella nyx,Midnight Litter Toad,Megophryidae,Leptobrachella,DD,4,87,283,18,10689690,Q3230062
+Pseudophilautus karunarathnai,Karunarathna’s Shrub Frog,Rhacophoridae,Pseudophilautus,CR,2,80,453,29,8928680,Q13409366
+Craugastor gutschei,Yoro Masked Rainfrog,Craugastoridae,Craugastor,EN,1,126,913,19,10818441,Q131841570
+Leptobrachella murphyi,Chiang Mai Leaf Litter Toad,Megophryidae,Leptobrachella,unknown,1,87,283,22,11373693,Q118512949
+Ameerega ignipedis,Serranía de Contamana Poison Frog,Dendrobatidae,Ameerega,LC,1,32,210,18,8489433,Q2842535
+Chiasmocleis sapiranga,Sapiranga Humming Frog,Microhylidae,Chiasmocleis,EN,1,38,736,22,2421926,Q4676218
+Mantella madagascariensis,Madagascan mantella,Mantellidae,Mantella,VU,14,16,265,25,2423184,Q2274131
+Megophrys synoria,,Megophryidae,Megophrys,VU,0,114,283,17,10897361,Q4664861
+Mantidactylus cowanii,,Mantellidae,Mantidactylus,NT,1,57,265,21,2423325,Q3286641
+Microhyla sriwijaya,Sriwijaya Narrow-mouth Frog,Microhylidae,Microhyla,unknown,1,60,736,19,12253391,Q118516743
+Oreobates discoidalis,Tucuman Robber Frog,Craugastoridae,Oreobates,DD,1,27,913,21,2424972,Q2209124
+Ameerega yoshina,Serranía de Contamana Poison Frog,Dendrobatidae,Ameerega,EN,1,32,210,16,8504143,Q2842561
+Neobatrachus kunapalari,Kunapalari frog,Limnodynastidae,Neobatrachus,LC,4,9,52,23,2429560,Q2276474
+Gephyromantis moseri,Moser's Madagascar Frog,Mantellidae,Gephyromantis,LC,2,53,265,20,2423225,Q2698586
+Pristimantis nankints,Nankints Rainfrog,Craugastoridae,Pristimantis,unknown,1,594,913,21,10872760,Q134087064
+Alsodes pehuenche,Pehuenche Spiny-chest Frog,Alsodidae,Alsodes,CR,2,19,30,17,2424429,Q2240227
+Atelopus boulengeri,Boulenger's Stubfoot Toad,Bufonidae,Atelopus,CR,4,100,655,19,5216686,Q2655402
+Gephyromantis blanci,White Madagascar Frog,Mantellidae,Gephyromantis,NT,5,53,265,20,2423229,Q2697405
+Odorrana utsunomiyaorum,Utsunomiya's Tip-nosed Frog,Ranidae,Odorrana,EN,2,64,447,23,2427276,Q1611415
+Mantella bernhardi,Bernhard's mantella,Mantellidae,Mantella,VU,7,16,265,18,2423182,Q2276150
+Dendropsophus kamagarini,Inotawa Tree Frog,Hylidae,Dendropsophus,LC,1,109,761,24,9246542,Q47492378
+Leptobrachella suiyangensis,Suiyang Leaf-litter Toad,Megophryidae,Leptobrachella,unknown,4,87,283,27,11119421,Q102815531
+Telmatobius intermedius,Allipaca Water Frog,Telmatobiidae,Telmatobius,EN,2,63,63,23,2424521,Q2209792
+Boophis andrangoloaka,,Mantellidae,Boophis,EN,1,80,265,21,10571255,Q2910512
+Feihyla vittata,Two-striped Bubble-nest Frog,Rhacophoridae,Feihyla,LC,7,6,453,15,10747786,Q27916739
+Kaloula aureata,Golden Burrowing Frog,Microhylidae,Kaloula,DD,2,19,736,15,5785509,Q3192248
+Cycloramphus bolitoglossus,Blumenau Button Frog,Cycloramphidae,Cycloramphus,LC,1,29,38,26,2424354,Q2238110
+Bufo bufo,common toad,Bufonidae,Bufo,LC,77,24,655,9,5217160,Q146375
+Crinia bilingua,Bilingual frog,Myobatrachidae,Crinia,LC,2,24,134,15,2424587,Q2243751
+Elachistocleis haroi,,Microhylidae,Elachistocleis,LC,0,22,736,20,8499850,Q15267945
+Boophis viridis,Green bright-eyed frog,Mantellidae,Boophis,LC,5,80,265,15,2423387,Q2698717
+Leptobrachella petrops,Stone Litter Toad,Megophryidae,Leptobrachella,NT,1,87,283,22,10807929,Q30921020
+Boophis ankaratra,Ankaratra Bright-eyed Frog,Mantellidae,Boophis,LC,3,80,265,17,2423429,Q2697706
+Ololygon strigilata,Bahia Snouted Treefrog,Hylidae,Ololygon,LC,1,48,761,19,10730532,Q2706750
+Paedophryne swiftorum,,Microhylidae,Paedophryne,LC,2,7,736,21,8811094,Q2169503
+Strabomantis cerastes,Palma Real Robber Frog,Craugastoridae,Strabomantis,CR,2,16,913,21,2425974,Q1592526
+Gephyromantis boulengeri,Boulenger's Madagascar Frog,Mantellidae,Gephyromantis,LC,2,53,265,24,2423277,Q541932
+Vitreorana eurygnatha,Rio Glass Frog,Centrolenidae,Vitreorana,LC,2,11,167,21,8743060,Q28047470
+Raorchestes silentvalley,Silent Valley Bush Frog,Rhacophoridae,Raorchestes,NT,3,73,453,24,9539038,Q26702204
+Amolops yunkaiensis,Yunkai Torrent Frog,Ranidae,Amolops,NT,5,64,447,19,9711561,Q60617879
+Mantella expectata,Blue-legged mantella,Mantellidae,Mantella,EN,9,16,265,18,2423183,Q2277148
+Hyperolius robustus,Gembe Reed Frog,Hyperoliidae,Hyperolius,DD,1,150,234,19,5217656,Q1942901
+Pseudophilautus amboli,Amboli Bush Frog,Rhacophoridae,Pseudophilautus,LC,10,80,453,22,5785933,Q3282205
+Hylophorbus sigridae,Sigrid's Mawatta Frog,Microhylidae,Hylophorbus,LC,1,13,736,20,10894551,Q17000347
+Strabomantis necerus,Mindo Robber Frog,Craugastoridae,Strabomantis,CR,1,16,913,20,2425958,Q3006526
+Megophrys baolongensis,Baolong Horned Toad,Megophryidae,Megophrys,CR,4,114,283,22,10852356,Q3570900
+Rhacophorus marmoridorsum,Marbled Flying Treefrog,Rhacophoridae,Rhacophorus,VU,1,45,453,25,5217242,Q4662344
+Hoplobatrachus rugulosus,Chinese edible frog,Dicroglossidae,Hoplobatrachus,LC,14,5,234,24,2430382,Q711322
+Excidobates condor,Cóndor Poison Frog,Dendrobatidae,Excidobates,EN,1,3,210,18,9646905,Q3061829
+Dendropsophus riveroi,Rivero's Amazon Treefrog,Hylidae,Dendropsophus,LC,1,109,761,21,2428551,Q2703079
+Paratelmatobius lutzii,Lutz's Rapids Frog,Leptodactylidae,Paratelmatobius,CR,1,7,241,22,2426187,Q2698850
+Ecnomiohyla echinata,Oaxacan Fringe-limbed Treefrog,Hylidae,Ecnomiohyla,CR,1,12,761,20,2428666,Q2708276
+Limnonectes longchuanensis,Longchuan Big-headed Frog,Dicroglossidae,Limnonectes,DD,4,82,234,26,7880935,Q25387333
+Conraua goliath,Goliath frog,Conrauidae,Conraua,EN,41,8,8,15,2428946,Q739887
+Pseudophilautus kani,Kani Bushfrog,Rhacophoridae,Pseudophilautus,LC,3,80,453,20,10555860,Q3409800
+Gracixalus guangdongensis,Guangdong Tree Frog,Rhacophoridae,Gracixalus,LC,4,19,453,25,9707052,Q60617873
+Pelophylax terentievi,,Ranidae,Pelophylax,LC,3,24,447,21,2426692,Q931372
+Hyperolius jacobseni,Jacobsen's Long Reed Frog,Hyperoliidae,Hyperolius,DD,1,150,234,20,8457300,Q18283857
+Bokermannohyla pseudopseudis,Veadeiros tree frog,Hylidae,Bokermannohyla,LC,1,32,761,28,2428039,Q2707165
+Boophis lichenoides,Warty Bright-eyed Frog,Mantellidae,Boophis,LC,2,80,265,19,2423411,Q2698499
+Andinobates tolimensis,,Dendrobatidae,Andinobates,VU,1,15,210,22,8240569,Q28016758
+Kaloula pulchra,Malaysian Narrowmouth Toad,Microhylidae,Kaloula,LC,26,19,736,15,2421636,Q931167
+Ololygon atrata,Peixoto's Snouted Treefrog,Hylidae,Ololygon,DD,2,48,761,15,10809689,Q917966
+Rupirana cardosoi,,Leptodactylidae,Rupirana,VU,1,1,241,17,2424400,Q1594428
+Sarcohyla cyclada,Tan-edged Treefrog,Hylidae,Sarcohyla,VU,1,26,761,17,10862239,Q917868
+Limnodynastes salmini,Salmon-striped frog,Limnodynastidae,Limnodynastes,LC,6,15,52,21,2429579,Q2274028
+Atelopus walkeri,Walker's Stubfoot Toad,Bufonidae,Atelopus,DD,1,100,655,16,5216704,Q2236870
+Rana kukunoris,Plateau Wood Frog,Ranidae,Rana,LC,5,68,447,14,2426780,Q3014659
+Gephyromantis redimitus,Banded Madagascar Frog,Mantellidae,Gephyromantis,LC,2,53,265,23,2423227,Q655914
+Chiasmocleis antenori,Ecuador Silent Frog,Microhylidae,Chiasmocleis,LC,1,38,736,21,10707733,Q28036727
+Paracrinia haswelli,Haswell's frog,Myobatrachidae,Paracrinia,LC,4,3,134,19,2424624,Q2217463
+Lithobates zweifeli,Zweifel's Frog,Ranidae,Lithobates,LC,3,53,447,19,2427118,Q4670077
+Cacosternum namaquense,Namaqua caco,Pyxicephalidae,Cacosternum,LC,1,16,88,22,2429900,Q2244600
+Amolops wuyiensis,Wuyi Torrent Frog,Ranidae,Amolops,LC,8,64,447,17,5217770,Q2697807
+Cornufer boulengeri,Boulenger's Platymantis,Ceratobatrachidae,Cornufer,LC,11,58,102,19,2421481,Q28057387
+Megophrys nankunensis,Boulenophrys nankunensis,Megophryidae,Megophrys,unknown,5,114,283,21,10655078,Q106621559
+Megophrys oreocrypta,Garo White-lipped Horned Frog,Megophryidae,Megophrys,CR,1,114,283,20,10798917,
+Sphaerotheca strachani,Pakistan Bullfrog,Dicroglossidae,Sphaerotheca,DD,1,11,234,22,5218243,Q4681807
+Leptobrachella picta,Painted Slender Litter Frog,Megophryidae,Leptobrachella,LC,1,87,283,20,10855366,Q2240447
+Craugastor charadra,Robber frog,Craugastoridae,Craugastor,VU,1,126,913,19,2430741,Q3002258
+Phrynomedusa fimbriata,Spiny-knee Leaf Frog,Phyllomedusidae,Phrynomedusa,EX,1,6,66,22,2428602,Q2699413
+Boophis guibei,Warty Bright-eyed Frog,Mantellidae,Boophis,LC,2,80,265,14,2423417,Q2698414
+Megophrys stejnegeri,Mindanao horned frog,Megophryidae,Megophrys,LC,3,114,283,20,2424672,Q2240645
+Nymphargus luteopunctatus,,Centrolenidae,Nymphargus,EN,0,42,167,25,2429389,Q3006779
+Boophis mandraka,Mandraka Bright-eyed Frog,Mantellidae,Boophis,CR,1,80,265,16,2423405,Q2700309
+Megophrys koui,Zhushihe Mountain Toad,Megophryidae,Megophrys,LC,4,114,283,14,10870367,Q976716
+Pristimantis curtipes,Intac Robber Frog,Craugastoridae,Pristimantis,LC,2,594,913,21,2425589,Q4458715
+Sclerophrys villiersi,Villiers' Toad,Bufonidae,Sclerophrys,VU,1,44,655,21,10734485,Q603902
+Callulops personatus,Maprik Callulops Frog,Microhylidae,Callulops,LC,1,29,736,20,2421759,Q2242053
+Gephyromantis atsingy,,Mantellidae,Gephyromantis,EN,0,53,265,21,8886513,
+Metaphryniscus sosai,Sapito Rugoso Del Marahuaka,Bufonidae,Metaphryniscus,NT,4,1,655,20,2423136,Q2550796
+Atelopus nahumae,Stubfoot toad,Bufonidae,Atelopus,EN,3,100,655,16,5216674,Q2236446
+Leptomantis malkmusi,Malkmus’ Tree Frog,Rhacophoridae,Leptomantis,EN,1,13,453,20,10887894,Q19787944
+Teratohyla midas,Santa Cecilia Cochran Frog,Centrolenidae,Teratohyla,LC,2,5,167,16,7908072,Q28056639
+Zhangixalus duboisi,Dubois' Whipping Frog,Rhacophoridae,Zhangixalus,VU,5,40,453,19,10835025,Q112895208
+Boana roraima,Hoogmoed's Treefrog,Hylidae,Boana,LC,1,101,761,13,10730205,Q1942846
+Gephyromantis rivicola,Madagascan frog,Mantellidae,Gephyromantis,VU,1,53,265,22,2423275,Q2699357
+Hyperolius vilhenai,Luita River Reed Frog,Hyperoliidae,Hyperolius,DD,1,150,234,19,5217691,Q1945260
+Bombina bombina,European fire-bellied toad,Bombinatoridae,Bombina,LC,41,6,8,15,2423443,Q372267
+Oreophryne clamata,Noisy Cross Frog,Microhylidae,Oreophryne,DD,1,73,736,18,5216545,Q2702584
+Mantella milotympanum,Black-eared mantella,Mantellidae,Mantella,CR,12,16,265,21,2423178,Q2275287
+Meristogenys phaeomerus,Kapit Torrent Frog,Ranidae,Meristogenys,LC,1,13,447,23,2427314,Q2243928
+Sclerophrys asmarae,Asmara toad,Bufonidae,Sclerophrys,LC,2,44,655,19,10884826,Q2240200
+Pristimantis culatensis,La Culata’s Paramo Frog,Craugastoridae,Pristimantis,EN,1,594,913,23,2425630,Q3404074
+Ingerana charlesdarwini,Charles Darwin's Frog,Dicroglossidae,Ingerana,VU,3,4,234,23,2430443,Q1594589
+Pseudophilautus lunatus,Handapan Ella Shrub Frog,Rhacophoridae,Pseudophilautus,CR,1,80,453,23,5785925,Q28007833
+Incilius periglenes,golden toad,Bufonidae,Incilius,EX,43,39,655,19,2422444,Q320632
+Scutiger chintingensis,Chinting lazy toad,Megophryidae,Scutiger,VU,6,24,283,22,5217397,Q386364
+Amietia tenuoplicata,Amani River Frog,Pyxicephalidae,Amietia,LC,1,16,88,20,2429959,Q4672084
+Proceratophrys cururu,Toad-like Ground Frog,Odontophrynidae,Proceratophrys,VU,2,42,55,21,2424311,Q2239156
+Anaxyrus americanus,American toad,Bufonidae,Anaxyrus,LC,49,23,655,19,2422872,Q694496
+Hypopachus pictiventris,Nicaragua Narrowmouth Toad,Microhylidae,Hypopachus,LC,1,4,736,23,9023199,Q28024233
+Liuixalus feii,Fei’s Small Tree Frog,Rhacophoridae,Liuixalus,LC,2,6,453,14,8570499,Q21011763
+Nannophrys marmorata,Marbled Streamlined Frog,Dicroglossidae,Nannophrys,EN,3,4,234,20,2430509,Q2243460
+Nyctibatrachus grandis,Wayanad Night Frog,Nyctibatrachidae,Nyctibatrachus,EN,4,37,40,22,10885079,Q3346621
+Odontophrynus carvalhoi,Carvalho's Escuerzo,Odontophrynidae,Odontophrynus,LC,2,12,55,23,2424392,Q2238934
+Boophis tampoka,Beboka Bright-eyed Frog,Mantellidae,Boophis,LC,1,80,265,15,2423380,Q2910534
+Kaloula assamensis,,Microhylidae,Kaloula,VU,1,19,736,18,2421643,Q3192247
+Trachycephalus atlas,Bokermann's Casque-headed Treefrog,Hylidae,Trachycephalus,LC,2,19,761,20,5217961,Q2703549
+Rhacophorus poecilonotus,Sumatra Flying Frog,Rhacophoridae,Rhacophorus,LC,2,45,453,24,5217299,Q963513
+Megophrys insularis,Nan’ao Island Horned Toad,Megophryidae,Megophrys,CR,4,114,283,19,10783790,Q41581291
+Espadarana callistomma,Esmeralda's Giant Glass Frog,Centrolenidae,Espadarana,LC,1,5,167,22,10838265,Q4672865
+Sarcohyla toyota,Toyota’s Treefrog,Hylidae,Sarcohyla,CR,1,26,761,16,10698905,Q97277089
+Leptobrachium chapaense,Chapa Spadefoot Toad,Megophryidae,Leptobrachium,LC,5,37,283,23,2424700,Q2239229
+Craugastor olanchano,,Craugastoridae,Craugastor,CR,0,126,913,20,2430633,Q3002309
+Rhinella marina,Cane toad,Bufonidae,Rhinella,LC,52,98,655,15,5216933,Q321087
+Pristimantis pruinatus,Yavi Rainfrog,Craugastoridae,Pristimantis,VU,1,594,913,22,2425148,Q4454603
+Beddomixalus bijui,Montane Foam-nest Tree Frog,Rhacophoridae,Beddomixalus,EN,1,1,453,18,10889337,Q28653062
+Lithobates chiricahuensis,Chiricahua leopard frog,Ranidae,Lithobates,VU,12,53,447,25,2427049,Q4668354
+Ololygon centralis,Paranaiba Snouted Tree Frog,Hylidae,Ololygon,LC,1,48,761,18,10750129,Q727776
+Uperodon triangularis,Malabar Ramanella,Microhylidae,Uperodon,NT,5,12,736,21,9668627,Q28016724
+Amolops adicola,Adi Cascade Frog,Ranidae,Amolops,DD,4,64,447,15,12256523,Q110435361
+Atelopus pyrodactylus,,Bufonidae,Atelopus,CR,0,100,655,21,5216698,Q2868940
+Sarcohyla robertsorum,Roberts' Treefrog,Hylidae,Sarcohyla,VU,1,26,761,21,10795338,Q569976
+Ranoidea gilleni,Centralian tree frog,Pelodryadidae,Ranoidea,LC,2,73,235,16,10832445,Q2276378
+Lechriodus melanopyga,,Limnodynastidae,Lechriodus,LC,1,5,52,21,2429602,Q2239687
+Leptodactylus flavopictus,Yellow Painted Frog,Leptodactylidae,Leptodactylus,LC,1,87,241,25,5217594,Q2237874
+Bufo menglianus,Menglian Stream Toad,Bufonidae,Bufo,DD,4,24,655,15,5217161,Q4729023
+Eleutherodactylus lamprotes,Hispaniolan Orange-legged Frog,Eleutherodactylidae,Eleutherodactylus,CR,1,206,238,27,2424161,Q3012637
+Lithobates blairi,Plains Leopard Frog,Ranidae,Lithobates,LC,5,53,447,17,2427062,Q28035753
+Boophis madagascariensis,Madagascar Bright-eyed Frog,Mantellidae,Boophis,LC,9,80,265,24,2423393,Q2698568
+Ranoidea auae,,Pelodryadidae,Ranoidea,LC,1,73,235,13,10806014,Q970631
+Dendropsophus cruzi,Cassilandia Tree Frog,Hylidae,Dendropsophus,LC,2,109,761,19,2428547,Q2700874
+Scinax garbei,Eirunepe Snouted Treefrog,Hylidae,Scinax,LC,3,79,761,13,5217950,Q428329
+Boophis andohahela,Tanatana Bright-eyed Frog,Mantellidae,Boophis,VU,3,80,265,18,2423398,Q2697671
+Phrynopus dumicola,,Craugastoridae,Phrynopus,LC,0,38,913,18,9234844,Q35214064
+Pseudacris hypochondriaca,Baja California chorus frog,Hylidae,Pseudacris,LC,2,19,761,25,2428162,Q4680143
+Megophrys cheni,,Megophryidae,Megophrys,VU,1,114,283,15,10852229,Q18061067
+Pristimantis fasciatus,Pejia’s Striped Rain Frog,Craugastoridae,Pristimantis,VU,1,594,913,22,2425852,Q3404080
+Raorchestes rezakhani,Reza Khan's Bush Frog,Rhacophoridae,Raorchestes,DD,2,73,453,21,10743467,Q92925455
+Sanguirana mearnsi,Cabilian Frog,Ranidae,Sanguirana,LC,2,8,447,18,10797799,Q28050024
+Platymantis hazelae,Hazel's Wrinkled Ground Frog,Ceratobatrachidae,Platymantis,VU,1,32,102,19,2421494,Q2244641
+Megophrys rubrimera,Red-thighed Horned Frog,Megophryidae,Megophrys,EN,1,114,283,19,9360700,
+Mantella crocea,Yellow mantella,Mantellidae,Mantella,VU,8,16,265,15,2423176,Q2276837
+Kaloula ghoshi,Andaman Bullfrog,Microhylidae,Kaloula,VU,1,19,736,14,10824099,Q63163918
+Leptobrachella zhangyapingi,Ya-ping’s Litter Toad,Megophryidae,Leptobrachella,unknown,4,87,283,27,10724793,Q16440408
+Papurana kreffti,San Cristobal Treefrog,Ranidae,Papurana,LC,1,16,447,16,10713970,Q4674051
+Megophrys popei,Pope’s Shortlegged Toad,Megophryidae,Megophrys,NT,5,114,283,15,10807185,Q18169071
+Hyalinobatrachium iaspidiense,Yuruani Glass Frog,Centrolenidae,Hyalinobatrachium,LC,1,34,167,29,2429314,Q2213197
+Sclerophrys arabica,Duttaphrynus arabicus,Bufonidae,Sclerophrys,LC,40,44,655,19,10780480,Q25916787
+Theloderma gordoni,Red Mossy Frog,Rhacophoridae,Theloderma,LC,6,30,453,18,5217225,Q2704146
+Pseudophilautus reticulatus,Reticulated Thigh Shrub Frog,Rhacophoridae,Pseudophilautus,VU,3,80,453,27,5785900,Q2702670
+Litoria modica,Oruge Treefrog,Pelodryadidae,Litoria,LC,3,115,235,14,2427695,Q850604
+Pristimantis lemur,Rana Picuda,Craugastoridae,Pristimantis,VU,3,594,913,18,2425521,Q4454994
+Pseudopaludicola falcipes,Hensel’s Swamp Frog,Leptodactylidae,Pseudopaludicola,LC,2,26,241,25,2423521,Q3409791
+Microhyla heymonsi,Taiwan Rice Frog,Microhylidae,Microhyla,LC,8,60,736,18,2422117,Q3020622
+Scaphiophryne matsoko,,Microhylidae,Scaphiophryne,NT,0,9,736,21,10696871,Q17000333
+Craugastor tarahumaraensis,Tarahumara Barking Frog,Craugastoridae,Craugastor,LC,2,126,913,26,2430790,Q3002340
+Platymantis banahao,Banahao Forest Frog,Ceratobatrachidae,Platymantis,NT,1,32,102,19,2421546,Q2244974
+Breviceps namaquensis,Namaqua Rain Frog,Brevicipitidae,Breviceps,LC,8,21,38,21,5218073,Q2242089
+Leptodactylus savagei,Savage's Thin-toed Frog,Leptodactylidae,Leptodactylus,LC,2,87,241,21,5217534,Q3230026
+Amnirana occidentalis,,Ranidae,Amnirana,LC,0,12,447,21,2426943,Q28051051
+Guibemantis wattersoni,Watterson’s Tree Frog,Mantellidae,Guibemantis,EN,1,22,265,22,10865252,Q3119330
+Sanguirana acai,Alcala’s West Visayan Stream Frog,Ranidae,Sanguirana,NT,1,8,447,15,9470394,Q48162883
+Sarcohyla calvicollina,Cerro Pelón Treefrog,Hylidae,Sarcohyla,CR,1,26,761,22,10680715,Q917816
+Amolops himalayanus,Himalaya Sucker Frog,Ranidae,Amolops,NT,4,64,447,19,5217784,Q2706489
+Hadromophryne natalensis,Natal ghost frog,Heleophrynidae,Hadromophryne,LC,13,1,7,24,2428937,Q2226126
+Zhangixalus achantharrhena,Bengkulu Flying Frog,Rhacophoridae,Zhangixalus,LC,2,40,453,26,10893594,Q1813007
+Proceratophrys boiei,Bioe's Frog,Odontophrynidae,Proceratophrys,LC,3,42,55,20,2424315,Q533599
+Amolops mengyangensis,Mengyang Sucker Frog,Ranidae,Amolops,DD,7,64,447,21,5217791,Q2712777
+Boophis albipunctatus,Spotted Bright-eyed Frog,Mantellidae,Boophis,LC,1,80,265,21,2423408,Q612182
+Craugastor emleni,Robber frog,Craugastoridae,Craugastor,EN,2,126,913,17,2430734,Q1610058
+Didynamipus sjostedti,Four-digit Toad,Bufonidae,Didynamipus,VU,3,1,655,21,2422252,Q2670468
+Leptodactylus ochraceus,,Leptodactylidae,Leptodactylus,DD,0,87,241,23,5217503,Q4668777
+Leptobrachella sabahmontana,,Megophryidae,Leptobrachella,EN,0,87,283,27,10890758,Q16440410
+Leptobrachella puhoatensis,Pu Hoat Litter Toad,Megophryidae,Leptobrachella,EN,2,87,283,26,10833529,Q30921983
+Oreobates machiguenga,,Craugastoridae,Oreobates,DD,0,27,913,21,10862119,Q3355844
+Megophrys caobangensis,Cao Bang Spadefoot Toad,Megophryidae,Megophrys,DD,1,114,283,22,10759643,
+Pseudophilautus limbus,Haycock Shrub Frog,Rhacophoridae,Pseudophilautus,EN,1,80,453,22,5785970,Q28007809
+Mixophyes fleayi,Fleay's barred frog,Myobatrachidae,Mixophyes,EN,3,12,134,16,2424560,Q2274778
+Callulops doriae,,Microhylidae,Callulops,LC,0,29,736,16,2421746,Q979987
+Raorchestes ghatei,Ghate's Shrub Frog,Rhacophoridae,Raorchestes,LC,4,73,453,18,8764429,Q16758057
+Rhinella icterica,Yellow Cururu Toad,Bufonidae,Rhinella,LC,3,98,655,17,5216979,Q2212192
+Limnonectes deinodon,Flat-headed Corrugated Frog,Dicroglossidae,Limnonectes,LC,1,82,234,20,10879394,Q19281580
+Craugastor gollmeri,Evergreen Robber Frog,Craugastoridae,Craugastor,LC,2,126,913,19,2430828,Q3002277
+Anomaloglossus meansi,Ayanganna Rocket Frog,Aromobatidae,Anomaloglossus,unknown,2,32,136,21,9692797,Q54069431
+Polypedates otilophus,File-eared Tree Frog,Rhacophoridae,Polypedates,LC,5,25,453,21,2423777,Q2701156
+Megophrys takensis,Tak Horned Toad,Megophryidae,Megophrys,EN,1,114,283,18,7444138,Q3570910
+Pseudophilautus macropus,Bigfoot Shrub Frog,Rhacophoridae,Pseudophilautus,EN,2,80,453,24,5785892,Q28007891
+Dendropsophus ruschii,Rusch's Treefrog,Hylidae,Dendropsophus,LC,1,109,761,21,2428396,Q2699871
+Craugastor zunigai,Zúñiga’s Dirt Frog,Craugastoridae,Craugastor,LC,1,126,913,18,10749540,Q64140944
+Incilius mccoyi,McCoy's Toad,Bufonidae,Incilius,LC,1,39,655,15,10845648,Q3149910
+Rhacophorus baluensis,Balu Flying Frog,Rhacophoridae,Rhacophorus,LC,1,45,453,21,5217297,Q2706792
+Leptobrachium xanthops,Yellow-eyed Spadefoot Toad,Megophryidae,Leptobrachium,EN,1,37,283,22,8316436,Q2362913
+Oreolalax pingii,Ping's Toothed Toad,Megophryidae,Oreolalax,EN,7,20,283,16,2424793,Q2697146
+Kalophrynus tiomanensis,Tioman Sticky Frog,Microhylidae,Kalophrynus,NT,1,29,736,23,7528252,Q3192244
+Rhinella dorbignyi,D´Orbigny’s Toad,Bufonidae,Rhinella,LC,2,98,655,18,5216923,Q27987135
+Rana temporaria,Common frog,Ranidae,Rana,LC,54,68,447,15,2426805,Q27465
+Pseudophilautus viridis,Dull-green Shrub Frog,Rhacophoridae,Pseudophilautus,EN,2,80,453,23,5785843,Q28062137
+Leptobrachella bidoupensis,Bidoup Litter Toad,Megophryidae,Leptobrachella,CR,1,87,283,26,10764833,Q3230050
+Pristimantis andinodiabolus,Andean Devil Rainfrog,Craugastoridae,Pristimantis,unknown,1,594,913,27,11175254,Q134607992
+Kurixalus eiffingeri,Eiffinger’s Treefrog,Rhacophoridae,Kurixalus,LC,6,22,453,20,2423840,Q2698100
+Odorrana monjerai,Mount Jerai Frog,Ranidae,Odorrana,DD,1,64,447,17,2427261,Q3349368
+Allobates paleovarzensis,Amazonian nurse-frog,Aromobatidae,Allobates,LC,1,63,136,24,9221367,Q2838462
+Duttaphrynus atukoralei,,Bufonidae,Duttaphrynus,LC,0,29,655,23,5785358,Q28030498
+Megophrys chuannanensis,Chuanan Short-legged Toad,Megophryidae,Megophrys,NT,6,114,283,23,10899714,Q2239561
+Boana geographica,Map Treefrog,Hylidae,Boana,LC,5,101,761,17,10399964,Q2214071
+Megophrys carinense,Leptobrachium chapaensis,Megophryidae,Megophrys,LC,41,114,283,19,8983823,Q2212583
+Sarcohyla labeculata,Mixe Streamside Treefrog,Hylidae,Sarcohyla,CR,2,26,761,20,10771544,Q223387
+Cardioglossa schioetzi,Acha Tugi Long-fingered Frog,Arthroleptidae,Cardioglossa,VU,1,19,153,22,2429640,Q2240193
+Nyctibatrachus indraneili,Indraneil's Night Frog,Nyctibatrachidae,Nyctibatrachus,CR,4,37,40,25,10780219,Q3346622
+Astylosternus schioetzi,Apouh Night Frog,Arthroleptidae,Astylosternus,EN,1,12,153,23,2429629,Q2236176
+Pristimantis nicefori,Niceforo's Robber Frog,Craugastoridae,Pristimantis,LC,1,594,913,21,2425378,Q4458477
+Phasmahyla lisbella,,Phyllomedusidae,Phasmahyla,EN,0,8,66,19,9816110,Q54811014
+Oreophryne sibilans,Whistling Cross Frog,Microhylidae,Oreophryne,DD,1,73,736,19,5216546,Q2702525
+Boophis solomaso,Analambalotra Bright-eyed Frog,Mantellidae,Boophis,EN,1,80,265,16,2423425,Q2701275
+Nymphargus vicenteruedai,,Centrolenidae,Nymphargus,DD,0,42,167,24,2429349,Q4672386
+Pulchrana rawa,,Ranidae,Pulchrana,LC,0,18,447,14,10814135,Q56349853
+Osteocephalus deridens,Funny slender-legged treefrog,Hylidae,Osteocephalus,LC,2,26,761,22,2427622,Q917660
+Megophrys brachykolos,Short-legged horned toad,Megophryidae,Megophrys,EN,5,114,283,21,8897024,Q15233079
+Ranoidea callista,,Pelodryadidae,Ranoidea,LC,0,73,235,17,10768229,Q18719294
+Raorchestes lechiya,Lechiyappan’s Bush Frog,Rhacophoridae,Raorchestes,DD,2,73,453,19,9420188,Q47461208
+Nannophrys naeyakai,Sri Lanka Tribal Rock-frog,Dicroglossidae,Nannophrys,EN,1,4,234,19,2430507,Q3335691
+Sphaenorhynchus pauloalvini,Paulo's Lime Treefrog,Hylidae,Sphaenorhynchus,LC,1,15,761,27,2428017,Q2712066
+Scinax pedromedinae,Henle's Snouted Treefrog,Hylidae,Scinax,LC,2,79,761,19,5217890,Q957467
+Litoria paraewingi,Plains brown tree frog,Pelodryadidae,Litoria,LC,2,115,235,18,2427865,Q2276465
+Mantidactylus bourgati,bourgat's Madagascar Frog,Mantellidae,Mantidactylus,EN,1,57,265,22,2423314,Q3286638
+Boophis tasymena,Red Spotted Bright-eyed Frog,Mantellidae,Boophis,LC,2,80,265,16,2423415,Q2701268
+Wolterstorffina chirioi,Mount Oku Forest Tree Toad,Bufonidae,Wolterstorffina,CR,1,3,655,23,2422249,Q2703625
+Pristimantis mendax,Pistipata Robber Frog,Craugastoridae,Pristimantis,LC,1,594,913,19,2425772,Q4459315
+Tsingymantis antitra,Tsingy Madagascar Frog,Mantellidae,Tsingymantis,EN,2,1,265,20,2423306,Q1921941
+Callulops marmoratus,Marbled Callulops Frog,Microhylidae,Callulops,DD,1,29,736,20,2421752,Q2241577
+Pristimantis bernali,Argelia Robber Frog,Craugastoridae,Pristimantis,CR,2,594,913,20,2425142,Q4457866
+Rheohyla miotympanum,Small-eared Treefrog,Hylidae,Rheohyla,LC,1,1,761,20,10744356,Q28098129
+Agalychnis danieli,Antioquia Leaf Frog,Phyllomedusidae,Agalychnis,DD,1,13,66,18,10848419,Q28056131
+Pseudis platensis,Paraguayan Swimming Frog,Hylidae,Pseudis,LC,1,7,761,17,2428370,Q1241116
+Atelopus pictiventris,Painted Stubfoot Toad,Bufonidae,Atelopus,CR,1,100,655,21,5216693,Q2237279
+Pristimantis enigmaticus,,Craugastoridae,Pristimantis,LC,0,594,913,24,10837842,Q25381386
+Aglyptodactylus australis,,Mantellidae,Aglyptodactylus,EN,0,6,265,25,8689170,Q21011694
+Kurixalus raoi,Rao’s Frilled Treefrog,Rhacophoridae,Kurixalus,unknown,2,22,453,14,11860237,Q107397383
+Raorchestes thodai,Thoda Bush Frog,Rhacophoridae,Raorchestes,DD,4,73,453,18,10671587,Q3419093
+Gracixalus ananjevae,Ananjeva Asian Treefrog,Rhacophoridae,Gracixalus,LC,1,19,453,20,10687704,Q2234938
+Anomaloglossus kaiei,Kaie Rock Frog,Aromobatidae,Anomaloglossus,EN,2,32,136,20,2426210,Q4676943
+Lynchius nebulanastes,Canchaque Andes Frog,Craugastoridae,Lynchius,EN,2,8,913,21,2424938,Q930306
+Laliostoma labrosum,Madagascar Bullfrog,Mantellidae,Laliostoma,LC,2,1,265,19,2423194,Q2478809
+Leptodactylus paranaru,Peruíbe White-lipped Frog,Leptodactylidae,Leptodactylus,LC,1,87,241,22,12236337,Q133800434
+Oreophryne roedeli,,Microhylidae,Oreophryne,DD,0,73,736,18,10681917,Q25383690
+Austrochaperina mehelyi,Mehely's Land Frog,Microhylidae,Austrochaperina,LC,1,26,736,23,2421901,Q2241485
+Amolops yatseni,Yat-sen’s Torrent Frog,Ranidae,Amolops,LC,3,64,447,15,10188446,Q60590168
+Craugastor greggi,Gregg's Stream Frog,Craugastoridae,Craugastor,EN,1,126,913,17,2430792,Q3002279
+Duttaphrynus beddomii,Beddome's Toad,Bufonidae,Duttaphrynus,VU,5,29,655,21,5785351,Q3009139
+Ansonia malayana,Malaya Stream Toad,Bufonidae,Ansonia,LC,1,39,655,16,5216804,Q1941694
+Oreophrynella dendronastes,,Bufonidae,Oreophrynella,DD,0,9,655,26,2422511,Q960865
+Gephyromantis pseudoasper,Massif Madagascar Frog,Mantellidae,Gephyromantis,LC,2,53,265,25,2423257,Q2698747
+Feihyla palpebralis,Vietnamese Bubble-nest Frog,Rhacophoridae,Feihyla,LC,6,6,453,19,2423796,Q28052702
+Odontobatrachus smithi,Smith's Torrent-frog,Odontobatrachidae,Odontobatrachus,VU,1,5,5,22,9073398,Q20735757
+Pristimantis phalarus,,Craugastoridae,Pristimantis,EN,0,594,913,21,2425490,Q4455490
+Kassina jozani,Jozani Running Frog,Hyperoliidae,Kassina,EN,2,15,234,14,5217754,Q251383
+Limnonectes macrocephalus,Luzon fanged frog,Dicroglossidae,Limnonectes,NT,6,82,234,25,2430492,Q2243880
+Osornophryne cofanorum,Cofan Plump Toad,Bufonidae,Osornophryne,CR,1,11,655,22,10761437,Q3357311
+Craugastor decoratus,Adorned Robber Frog,Craugastoridae,Craugastor,LC,1,126,913,20,2430815,Q3002272
+Boophis blommersae,Bright-eyed frog,Mantellidae,Boophis,VU,1,80,265,18,2423421,Q2697737
+Ranoidea exophthalmia,,Pelodryadidae,Ranoidea,LC,1,73,235,21,10763985,Q917753
+Oreobates pereger,Ayacucho Andes Frog,Craugastoridae,Oreobates,EN,1,27,913,17,2424948,Q1594194
+Mantidactylus paidroa,,Mantellidae,Mantidactylus,EN,0,57,265,21,8187424,Q3286643
+Flectonotus pygmaeus,Ranita Marsupial Pigmea,Hemiphractidae,Flectonotus,LC,2,2,121,20,2430097,Q2209533
+Ecnomiohyla bailarina,Golden-eyed Fringe-limbed Treefrog,Hylidae,Ecnomiohyla,NT,1,12,761,21,7951821,Q18644432
+Synapturanus danta,Tapir Frog,Microhylidae,Synapturanus,unknown,2,9,736,18,11613178,Q112119680
+Rhacophorus monticola,,Rhacophoridae,Rhacophorus,VU,3,45,453,21,5217296,Q2703565
+Allobates marchesianus,Dull Rocket Frog,Aromobatidae,Allobates,LC,1,63,136,22,2426302,Q2838451
+Callulops biakensis,,Microhylidae,Callulops,LC,0,29,736,19,10671652,Q17256055
+Amazophrynella amazonicola,Amazonian Tree Toad,Bufonidae,Amazophrynella,LC,2,13,655,26,8622735,Q19814185
+Leptobrachella natunae,Natuna Borneo Frog,Megophryidae,Leptobrachella,DD,3,87,283,22,2424666,Q2239039
+Amolops mengdingensis,,Ranidae,Amolops,DD,1,64,447,21,10301503,Q64140928
+Megophrys microstoma,Asian Mountain Toad,Megophryidae,Megophrys,LC,6,114,283,20,10767884,Q2697281
+Eleutherodactylus lentus,Yellow mottled coqui,Eleutherodactylidae,Eleutherodactylus,EN,2,206,238,24,2424139,Q2274628
+Amolops kohimaensis,Kohima Spiny Torrent Frog,Ranidae,Amolops,DD,1,64,447,19,10891938,Q2843809
+Boana pulchella,Montevideo Treefrog,Hylidae,Boana,LC,2,101,761,15,10710561,Q1943019
+Boophis sibilans,East-central Bright-eyed Frog,Mantellidae,Boophis,LC,3,80,265,16,2423375,Q771995
+Dendrophryniscus carvalhoi,Carvalho's Tree Toad,Bufonidae,Dendrophryniscus,LC,1,15,655,26,2422261,Q2701617
+Leptobrachium abbotti,Abbott’s Litter Frog,Megophryidae,Leptobrachium,LC,3,37,283,21,2424680,Q2238841
+Uperoleia tyleri,Tyler's toadlet,Myobatrachidae,Uperoleia,NT,3,39,134,16,2424627,Q2274933
+Sphenophryne similis,Myola Land Frog,Microhylidae,Sphenophryne,DD,1,14,736,20,10701508,Q2241385
+Gephyromantis luteus,White Madagascar Frog,Mantellidae,Gephyromantis,LC,2,53,265,20,2423271,Q2698533
+Oreolalax granulosus,Yunnan Lazy Toad,Megophryidae,Oreolalax,NT,2,20,283,20,2424790,Q2240541
+Boophis liami,Liam's Bright-eyed Frog,Mantellidae,Boophis,CR,1,80,265,13,2423422,Q2699633
+Pristimantis mallii,Malli's Rain Frog,Craugastoridae,Pristimantis,CR,2,594,913,19,10641612,Q63346444
+Craugastor longirostris,Longsnout Robber Frog,Craugastoridae,Craugastor,LC,2,126,913,23,2430747,Q3002290
+Duttaphrynus noellerti,Noellert's Toad,Bufonidae,Duttaphrynus,CR,2,29,655,22,2422529,Q587538
+Ranoidea rara,,Pelodryadidae,Ranoidea,DD,0,73,235,13,10710290,Q4677484
+Raorchestes kaikatti,Kaikatti Bush Frog,Rhacophoridae,Raorchestes,EN,5,73,453,20,10813009,Q3419078
+Hyperolius kuligae,Camp Kivu Reed Frog,Hyperoliidae,Hyperolius,LC,1,150,234,18,5217682,Q1945087
+Choerophryne proboscidea,Njao Mountain Frog,Microhylidae,Choerophryne,LC,2,37,736,24,2421657,Q2241453
+Megophrys shapingensis,Shaping Horned Toad,Megophryidae,Megophrys,LC,6,114,283,22,9178012,Q28026539
+Rana kyoto,Dwarf Tago’s Brown Frog,Ranidae,Rana,unknown,2,68,447,10,11635097,Q115300906
+Bufo cryptotympanicus,Hidden-eared Toad,Bufonidae,Bufo,LC,7,24,655,21,5217154,Q1946179
+Callulops fuscus,Brown Callulops Frog,Microhylidae,Callulops,DD,1,29,736,16,2421747,Q2241432
+Scutiger tuberculatus,round-tubercled cat-eyed toad,Megophryidae,Scutiger,VU,8,24,283,21,5217413,Q1309891
+Incilius leucomyos,Honduras Rainforest Toad,Bufonidae,Incilius,NT,1,39,655,18,2422373,Q21968112
+Peltophryne fustiger,Western giant toad,Bufonidae,Peltophryne,LC,2,14,655,20,2422492,Q60594090
+Stumpffia analamaina,,Microhylidae,Stumpffia,CR,0,44,736,20,8449130,Q15268617
+Pseudopaludicola giarettai,,Leptodactylidae,Pseudopaludicola,LC,0,26,241,26,8705303,Q3409790
+Pristimantis muchimuk,Muchimuk Rain Frog,Craugastoridae,Pristimantis,VU,1,594,913,21,7689001,Q3404117
+Rhaebo ecuadorensis,Ecuadorian Forest Toad,Bufonidae,Rhaebo,LC,1,13,655,19,8577897,Q3429156
+Adenomera glauciae,Glaucia’s Terrestrial Nest-Building Frog,Leptodactylidae,Adenomera,LC,1,30,241,18,11210301,Q106460882
+Trachycephalus resinifictrix,Amazon Milk Frog,Hylidae,Trachycephalus,LC,17,19,761,28,5217956,Q672277
+Atelopus longibrachius,El Tambo Stubfoot Toad,Bufonidae,Atelopus,EN,1,100,655,22,5216655,Q2237106
+Megophrys auralensis,,Megophryidae,Megophrys,VU,1,114,283,20,8761056,Q2210207
+Pristimantis erythros,Blood Rain Frog,Craugastoridae,Pristimantis,CR,2,594,913,21,9730271,Q52333642
+Micrixalus candidus,White-Cheeked Dancing Frog,Micrixalidae,Micrixalus,EN,2,24,24,19,9850844,Q16862890
+Mantidactylus melanopleura,Fort-Dauphin Madagascar Frog,Mantellidae,Mantidactylus,LC,2,57,265,26,2423331,Q2701303
+Lechriodus aganoposis,,Limnodynastidae,Lechriodus,LC,1,5,52,21,2429605,Q2239548
+Pelophylax lessonae,edible frog,Ranidae,Pelophylax,LC,51,24,447,19,2426654,Q31694
+Leptodactylodon albiventris,Whitebelly Egg Frog,Arthroleptidae,Leptodactylodon,EN,2,15,153,27,2429622,Q430049
+Ptychadena mahnerti,Mahnert's Ridged Frog,Ptychadenidae,Ptychadena,LC,1,59,63,19,2428890,Q2699796
+Craugastor megalotympanum,San Martin Robber Frog,Craugastoridae,Craugastor,EN,1,126,913,25,2430691,Q3002294
+Humerana oatesii,Toungoo Frog,Ranidae,Humerana,DD,2,4,447,16,2426851,Q3010723
+Proceratophrys bagnoi,,Odontophrynidae,Proceratophrys,EN,0,42,55,21,8622832,Q15401925
+Vitreorana gorzulae,Bolivar Giant Glass Frog,Centrolenidae,Vitreorana,LC,2,11,167,19,10709234,Q28055370
+Craugastor epochthidius,,Craugastoridae,Craugastor,CR,0,126,913,23,2430715,Q3002273
+Oreophryne atrigularis,Black-throated Cross Frog,Microhylidae,Oreophryne,DD,1,73,736,22,5216542,Q2698437
+Gephyromantis klemmeri,Klemmer's Madagascar Frog,Mantellidae,Gephyromantis,EN,1,53,265,22,2423267,Q2698172
+Pseudacris streckeri,Strecker's chorus frog,Hylidae,Pseudacris,LC,3,19,761,20,2428160,Q2274954
+Atelopus varius,Variable Harlequin Frog,Bufonidae,Atelopus,CR,11,100,655,15,5216646,Q310885
+Silverstoneia punctiventris,,Dendrobatidae,Silverstoneia,EN,0,8,210,27,10718275,Q15111548
+Litoria staccato,Chattering Rock Frog,Pelodryadidae,Litoria,LC,2,115,235,16,2427901,Q4672290
+Craugastor phasma,Ghost Flesh-bellied Frog,Craugastoridae,Craugastor,CR,1,126,913,17,2430703,Q3002319
+Incilius guanacaste,Guanacaste Spiny Toadlet,Bufonidae,Incilius,EN,2,39,655,19,10727066,Q2704580
+Bufotes viridis,European green toad,Bufonidae,Bufotes,LC,66,20,655,15,9529916,Q243242
+Odorrana leporipes,Lung Tao Shan Frog,Ranidae,Odorrana,DD,2,64,447,18,2427268,Q3018942
+Microhyla tetrix,Tenasserim Narrow-mouthed Frog,Microhylidae,Microhyla,unknown,1,60,736,16,11199667,Q116944336
+Pristimantis petersioides,James Peters' Rainfrog,Craugastoridae,Pristimantis,unknown,1,594,913,25,11118957,Q112671938
+Peltophryne dunni,Central Cuban Long-nosed Toad,Bufonidae,Peltophryne,EN,1,14,655,17,10842924,Q122463063
+Ecnomiohyla thysanota,Cerro Mali Treefrog,Hylidae,Ecnomiohyla,DD,1,12,761,21,2428653,Q2701921
+Raorchestes chlorosomma,Green eyed bushfrog,Rhacophoridae,Raorchestes,EN,6,73,453,23,10809299,Q3419066
+Scutiger pingwuensis,Pingwu lazy toad,Megophryidae,Scutiger,EN,8,24,283,20,5217401,Q1310162
+Boophis laurenti,Andinrgitra Bright-eyed Frog,Mantellidae,Boophis,EN,2,80,265,16,2423430,Q605171
+Rheobates pseudopalmatus,Los Auribios Rocket Frog,Aromobatidae,Rheobates,LC,1,2,136,24,2426200,Q3061156
+Megophrys shuichengensis,,Megophryidae,Megophrys,DD,3,114,283,24,8491611,Q28026572
+Boana multifasciata,Many-banded Treefrog,Hylidae,Boana,LC,2,101,761,19,9888761,Q2212979
+Nidirana chapaensis,Chapa Frog,Ranidae,Nidirana,LC,4,17,447,19,10146380,Q4678512
+Atelopus barbotini,Purple Harlequin Toad,Bufonidae,Atelopus,LC,2,100,655,18,10873418,Q2868923
+Epipedobates darwinwallacei,Darwin Wallace Poison-Frog,Dendrobatidae,Epipedobates,EN,2,8,210,27,8972122,Q3055772
+Odorrana narina,Ryukyu Tip-nosed Frog,Ranidae,Odorrana,EN,4,64,447,15,2427210,Q514328
+Exerodonta chimalapa,Chimalapa Treefrog,Hylidae,Exerodonta,EN,1,9,761,20,2427952,Q2707096
+Atelopus oxyrhynchus,Merida's Stubfoot Toad,Bufonidae,Atelopus,CR,2,100,655,20,5216640,Q285704
+Oreophryne penelopeia,,Microhylidae,Oreophryne,CR,0,73,736,21,10898870,Q28052226
+Craugastor palenque,Palenque Robber Frog,Craugastoridae,Craugastor,VU,1,126,913,19,2430802,Q3002313
+Poyntonophrynus damaranus,Damarland Pygmy Toad,Bufonidae,Poyntonophrynus,DD,1,11,655,25,2422453,Q1941811
+Pelophryne api,Api Dwarf Toad,Bufonidae,Pelophryne,NT,1,14,655,14,2422565,Q2699152
+Boana wavrini,Upper Orinoco Treefrog,Hylidae,Boana,LC,1,101,761,13,10852279,Q1942953
+Hyloscirtus sethmacfarlanei,Seth MacFarlane’s Torrent Frog,Hylidae,Hyloscirtus,unknown,18,41,761,27,12176383,Q116841312
+Asterophrys pullifer,Wondiwoi Callulops Frog,Microhylidae,Asterophrys,DD,1,8,736,20,10842509,Q3409632
+Boana guentheri,Gunther's Brazilian Treefrog,Hylidae,Boana,LC,2,101,761,15,10868085,Q1942629
+Pristimantis nimbus,Cloud Forst Rainfrog,Craugastoridae,Pristimantis,EN,1,594,913,19,9448406,Q43387476
+Megophrys vegrandis,,Megophryidae,Megophrys,EN,4,114,283,19,8465421,Q17000339
+Amazophrynella siona,Siona Amazonian Toadlet,Bufonidae,Amazophrynella,LC,1,13,655,20,10294306,Q55449653
+Boophis entingae,,Mantellidae,Boophis,LC,1,80,265,16,9909479,Q2910516
+Megophrys pachyproctus,Convex-vented horned toad,Megophryidae,Megophrys,DD,4,114,283,22,10782957,Q2240687
+Rhacophorus georgii,Tuwa Flying Frog,Rhacophoridae,Rhacophorus,LC,6,45,453,19,5217313,Q921274
+Kurixalus banaensis,Bana Bubble-nest Frog,Rhacophoridae,Kurixalus,LC,2,22,453,19,5785772,Q28064958
+Micrixalus kottigeharensis,Kottigehar Bubble-nest Frog,Micrixalidae,Micrixalus,CR,5,24,24,26,2429512,Q2244695
+Edalorhina perezi,Perez’s Snouted Frog,Leptodactylidae,Edalorhina,LC,2,2,241,17,2423530,Q2238311
+Lithobates warszewitschii,Warszewitsch's Frog,Ranidae,Lithobates,LC,2,53,447,25,2427161,Q3008613
+Meristogenys penrissenensis,Penrissen Torrent Frog,Ranidae,Meristogenys,EN,1,13,447,27,8806513,Q22009313
+Spinomantis brunae,Bruna's Madagascan stream frog,Mantellidae,Spinomantis,EN,2,14,265,18,2423355,Q17107816
+Zachaenus parvulus,Cycloramphus parvulus,Cycloramphidae,Zachaenus,LC,35,2,38,18,2424301,Q1935909
+Pristimantis chimu,Chimu Robber Frog,Craugastoridae,Pristimantis,DD,1,594,913,18,2425304,Q3404064
+Pseudophryne dendyi,Dendy's toadlet,Myobatrachidae,Pseudophryne,LC,3,22,134,19,2424576,Q2243631
+Crinia deserticola,Desert froglet,Myobatrachidae,Crinia,LC,5,24,134,18,2424592,Q549552
+Sphaenorhynchus platycephalus,South American Lime Treefrog,Hylidae,Sphaenorhynchus,LC,2,15,761,29,2428012,Q2713008
+Raorchestes keirasabinae,Keira’s Shrub Frog,Rhacophoridae,Raorchestes,VU,1,73,453,24,11129453,Q119157118
+Kurixalus berylliniris,Green Iris Tree Frog,Rhacophoridae,Kurixalus,DD,4,22,453,22,8858931,Q22348485
+Kaloula kokacii,Bicol narrowmouth toad,Microhylidae,Kaloula,LC,2,19,736,15,2421635,Q2241625
+Amolops panhai,Tenasserim Cascade Frog,Ranidae,Amolops,LC,2,64,447,14,5217810,Q4671714
+Pseudophilautus silus,Pug-nosed Shrub Frog,Rhacophoridae,Pseudophilautus,unknown,3,80,453,21,5785928,Q28061905
+Hydrophylax gracilis,,Ranidae,Hydrophylax,LC,1,4,447,20,10884724,Q28050683
+Leptobrachium leucops,White-eyed Spadefoot Toad,Megophryidae,Leptobrachium,VU,2,37,283,21,8377529,Q1191979
+Lithobates pipiens,Northern Leopard Frog,Ranidae,Lithobates,LC,24,53,447,18,2427185,Q1819586
+Pithecopus azureus,Southern Orange-legged Leaf Frog,Phyllomedusidae,Pithecopus,DD,2,12,66,18,10838752,Q28925523
+Oreophryne biroi,New Guinea Cross Frog,Microhylidae,Oreophryne,LC,1,73,736,16,5216527,Q2242341
+Gastrophryne mazatlanensis,Mazatlan Narrowmouth Toad,Microhylidae,Gastrophryne,LC,1,4,736,26,10813973,Q15179108
+Ischnocnema verrucosa,Brazilian Big-headed Frog,Brachycephalidae,Ischnocnema,LC,2,38,78,21,2424864,Q642649
+Gastrophrynoides immaculatus,Tung's Narrow-mouthed Frog,Microhylidae,Gastrophrynoides,VU,1,2,736,28,8501541,Q3099223
+Megophrys selatanensis,South Sumatran Horned-frog,Megophryidae,Megophrys,unknown,1,114,283,22,11374354,Q117475129
+Pulchrana centropeninsularis,,Ranidae,Pulchrana,EN,0,18,447,28,10817832,Q56350022
+Dendropsophus bromeliaceus,Teresensis’ Bromeliad Treefrog,Hylidae,Dendropsophus,LC,2,109,761,26,8768680,Q42306485
+Centrolene quindianum,Glass frog,Centrolenidae,Centrolene,VU,4,36,167,21,2429503,Q657963
+Stereocyclops palmipes,,Microhylidae,Stereocyclops,EN,0,4,736,22,8587132,Q3498748
+Lithobates montezumae,Montezuma leopard frog,Ranidae,Lithobates,LC,4,53,447,21,2427052,Q3004323
+Pelophylax ridibundus,marsh frog,Ranidae,Pelophylax,LC,66,24,447,21,2426661,Q319393
+Osornophryne talipes,Cannatella's plump toad,Bufonidae,Osornophryne,VU,2,11,655,20,2422196,Q1942254
+Dendropsophus brevifrons,Crump Treefrog,Hylidae,Dendropsophus,LC,1,109,761,24,2428567,Q2706798
+Philautus acutus,Raspy Bush Frog,Rhacophoridae,Philautus,LC,1,56,453,16,2423669,Q2700786
+Allobates crombiei,,Aromobatidae,Allobates,LC,0,63,136,18,2426288,Q2838401
+Nyctimystes calcaratus,,Pelodryadidae,Nyctimystes,NT,0,47,235,22,9110708,Q20722468
+Hyalinobatrachium guairarepanense,El Ávila Glass Frog,Centrolenidae,Hyalinobatrachium,EN,1,34,167,33,2429324,Q1942620
+Pseudacris brimleyi,Brimley's Chorus Frog,Hylidae,Pseudacris,LC,2,19,761,19,2428175,Q2522791
+Ischnocnema juipoca,Souzas Robber Frog,Brachycephalidae,Ischnocnema,LC,2,38,78,19,2424873,Q4686175
+Lithobates catesbeianus,American Bullfrog,Ranidae,Lithobates,LC,52,53,447,23,2427091,Q159404
+Leptodactylodon mertensi,Mertens' Egg Frog,Arthroleptidae,Leptodactylodon,EN,1,15,153,24,2429619,Q1941659
+Incilius alvarius,Colorado River toad,Bufonidae,Incilius,LC,16,39,655,17,2422432,Q10534901
+Crinia sloanei,Sloane's froglet,Myobatrachidae,Crinia,EN,2,24,134,14,2424591,Q2210512
+Oreophryne jeffersoniana,Komodo Cross Frog,Microhylidae,Oreophryne,LC,1,73,736,24,5216537,Q2242772
+Hyla arborea,Common Tree Frog,Hylidae,Hyla,LC,48,24,761,12,2427573,Q2142057
+Odorrana mutschmanni,Mutschmann’s Frog,Ranidae,Odorrana,DD,1,64,447,20,9421542,Q24958819
+Rhinella hoogmoedi,,Bufonidae,Rhinella,LC,2,98,655,18,5216847,Q4672342
+Nymphargus garciae,García’s Glassfrog,Centrolenidae,Nymphargus,VU,1,42,167,18,2429368,Q3005977
+Pristimantis minimus,Minute Rainfrog,Craugastoridae,Pristimantis,EN,1,594,913,20,7405227,Q3404114
+Pseudophilautus fergusonianus,Ferguson's Shrub Frog,Rhacophoridae,Pseudophilautus,LC,1,80,453,29,5785902,Q28064725
+Rana ulma,Ryukyu Brown Frog,Ranidae,Rana,VU,2,68,447,9,8718778,Q3418764
+Papurana florensis,Floresian Frog,Ranidae,Papurana,LC,2,16,447,18,10793331,Q28050429
+Phyllodytes maculosus,Spotted Heart-tongued Frog,Hylidae,Phyllodytes,LC,2,15,761,21,5217981,Q3012924
+Odorrana macrotympana,Large-eared Stinky Frog,Ranidae,Odorrana,DD,2,64,447,21,2427205,Q4669842
+Hyloscirtus mashpi,Mashpi Torrenteer,Hylidae,Hyloscirtus,EN,1,41,761,18,9195949,Q21011753
+Chalcorana macrops,,Ranidae,Chalcorana,VU,0,10,447,18,10862007,Q4670054
+Xenopus laevis,African clawed toad,Pipidae,Xenopus,LC,41,29,41,14,5217334,Q654718
